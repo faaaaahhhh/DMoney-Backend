@@ -1,0 +1,8 @@
+# Use this workspace to collaborate
+workspace:
+  id: e97b0fb8-158c-4584-83fb-0e5e4c6dc4c4
+
+localResources:
+  specs:
+    - ..\swagger\swaggerTrnx.yaml
+    - ..\swagger\swaggerUser.yaml
